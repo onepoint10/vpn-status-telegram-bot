@@ -1,14 +1,9 @@
 ################################################################################
+#                                                                         1.0  #
 #                                                                              #
-#   __      __   _                    _   _   _   _   _   _   _   _   _   _    #
-#   \ \    / /  | |    ___  _ __ ___ | | | | | | | | | | | | | | | | | | | |   #
-#    \ \/\/ /   | |   / _ \| '_ ` _ \| | | | | | | | | | | | | | | | | | | |   #
-#     \_/\_/    | |__| (_) | | | | | | | |_| |_| |_| |_| |_| |_| |_| |_| |_|   #
-#                |_(_)\___/|_| |_| |_|_|                                     #
-#                                                                              #
-#   Cross-Platform VPN Monitor — Production Ready                             #
-#   🐧 Linux • 🍎 macOS • 🪟 Windows                                           #
-#   Continuous VPN monitoring + Telegram alerts + /status command            #
+#   Cross-Platform VPN Monitor — Production Ready                              #
+#   🐧 Linux • 🍎 macOS • 🪟 Windows                                          #
+#   Continuous VPN monitoring + Telegram alerts + /status command              #
 #                                                                              #
 ################################################################################
 
